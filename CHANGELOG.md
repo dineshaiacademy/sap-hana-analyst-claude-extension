@@ -1,5 +1,9 @@
 # SAP HANA Analyst MCP bundle changelog
 
+## 2.0.1
+
+- Added an optional PayPal coffee contribution link to the extension description and packaged README.
+
 ## 2.0.0
 
 - Claude Desktop extension with 34 read-only SAP HANA tools for connection checks, schema exploration, SQL queries, and query analysis.

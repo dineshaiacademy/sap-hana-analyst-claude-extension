@@ -24,6 +24,10 @@ The first start downloads SAP's `hdbcli` driver once (needs internet). SAP's lic
 
 Use a database login that can only `SELECT`, such as `MCP_READER`. Never use an admin login.
 
+## Support this project
+
+If SAP HANA Analyst saved you time, you can [buy us a coffee via PayPal](https://www.paypal.com/ncp/payment/BY5NCR57JDUTC). Your support helps us fix bugs and test new releases.
+
 ## Licence
 
 MIT: free for personal and commercial use. See `LICENSE` and `THIRD-PARTY-NOTICES.txt`.
