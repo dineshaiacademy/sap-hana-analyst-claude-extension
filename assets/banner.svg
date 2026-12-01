@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="SAP HANA Analyst for Claude Desktop by Dinesh AI Academy">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="0.6" stop-color="#10233F"/>
+      <stop offset="1" stop-color="#1B3358"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBBF24"/>
+      <stop offset="0.55" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.45">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glow)"/>
+  <rect x="0" y="334" width="1280" height="6" fill="url(#amber)"/>
+
+  <g transform="translate(64,48)">
+    <circle cx="22" cy="22" r="21" fill="none" stroke="url(#amber)" stroke-width="2.2"/>
+    <text x="22" y="29" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">D<tspan fill="#F59E0B">A</tspan></text>
+    <text x="56" y="21" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">DINESH <tspan fill="#F59E0B">AI</tspan> ACADEMY</text>
+    <text x="56" y="39" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#C9D3E3">Skills Today. Lead Tomorrow.</text>
+  </g>
+
+  <g transform="translate(64,122)">
+    <rect width="262" height="32" rx="16" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="131" y="21" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FBBF24">Claude Desktop Extension · MCP</text>
+  </g>
+
+  <text x="64" y="218" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">SAP HANA Analyst</text>
+  <text x="64" y="268" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FBBF24">Ask your SAP HANA data in plain English.</text>
+  <text x="64" y="306" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#AEBBD0">One-click install · Connect with your own HANA credentials · Built for analysts &amp; teams</text>
+
+  <!-- Database + chat illustration -->
+  <g transform="translate(930,70)">
+    <rect x="-14" y="-14" width="304" height="228" rx="22" fill="#FFFFFF" fill-opacity="0.06"/>
+    <rect width="276" height="200" rx="16" fill="#0E1E3A" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <!-- DB cylinder -->
+    <g transform="translate(32,40)" fill="none" stroke="#F59E0B" stroke-width="2">
+      <ellipse cx="40" cy="10" rx="40" ry="11"/>
+      <path d="M0 10V90c0 6 18 11 40 11s40-5 40-11V10"/>
+      <path d="M0 37c0 6 18 11 40 11s40-5 40-11" stroke-opacity="0.6"/>
+      <path d="M0 64c0 6 18 11 40 11s40-5 40-11" stroke-opacity="0.6"/>
+    </g>
+    <text x="72" y="172" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FBBF24">SAP HANA</text>
+    <!-- arrow -->
+    <path d="M124 100h26" stroke="#5B6B85" stroke-width="2" stroke-dasharray="4 4"/>
+    <path d="M150 94l8 6-8 6" fill="none" stroke="#5B6B85" stroke-width="2"/>
+    <!-- chat bubbles -->
+    <rect x="166" y="44" width="92" height="30" rx="10" fill="#1B3358"/>
+    <rect x="176" y="55" width="62" height="5" rx="2.5" fill="#AEBBD0"/>
+    <rect x="166" y="86" width="92" height="44" rx="10" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-opacity="0.6"/>
+    <polyline points="176,120 192,106 206,113 222,97 246,103" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="166" y="142" width="92" height="30" rx="10" fill="#1B3358"/>
+    <rect x="176" y="153" width="48" height="5" rx="2.5" fill="#AEBBD0"/>
+  </g>
+</svg>
