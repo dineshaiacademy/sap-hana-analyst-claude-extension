@@ -1,38 +1,18 @@
-# Secrets & local config — never commit credentials
+# Local credentials and settings
 .env
 .env.*
-!.env.example
-*.pem
-*.key
-secrets.*
-credentials.*
+info.txt
+.mcp.json
+.claude/settings.local.json
 
-# Build output (publish .mcpb files via GitHub Releases, not in git)
-*.mcpb
-*.dxt
-dist/
-build/
-out/
-
-# Node
-node_modules/
-npm-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# Python
-__pycache__/
-*.py[cod]
+# Local Python environment and generated files
 .venv/
-venv/
-*.egg-info/
-.pytest_cache/
-
-# Editors & OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-
-# Logs
+__pycache__/
+.ruff_cache/
 *.log
+*.bak
+dist/
+
+# Local project notes and scripts
+/project-log.md
+Fix-ClaudeCode-Path.ps1
