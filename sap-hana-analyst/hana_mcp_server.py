@@ -168,7 +168,7 @@ mcp = MCPServer(
         "SQL you used when asked."
     ),
     website_url="https://dineshaiacademy.com",
-    version="2.0.0",
+    version="2.0.1",
 )
 
 _user = os.environ.get("HANA_USER", "")

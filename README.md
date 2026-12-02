@@ -58,14 +58,14 @@ uv run setup/build_mcpb.py
 
 The command builds all four targets. To build a subset, pass the target names, for example `uv run setup/build_mcpb.py windows mac-arm`. [Install uv](https://docs.astral.sh/uv/getting-started/installation/)
 
-| Target | Bundle for version `2.0.0` |
+| Target | Bundle for version `2.0.1` |
 | --- | --- |
-| Windows x64 | `sap-hana-analyst-2.0.0-windows.mcpb` |
-| macOS Apple Silicon | `sap-hana-analyst-2.0.0-mac-arm.mcpb` |
-| macOS Intel | `sap-hana-analyst-2.0.0-mac-intel.mcpb` |
-| Linux x86-64 | `sap-hana-analyst-2.0.0-linux.mcpb` |
+| Windows x64 | `sap-hana-analyst-2.0.1-windows.mcpb` |
+| macOS Apple Silicon | `sap-hana-analyst-2.0.1-mac-arm.mcpb` |
+| macOS Intel | `sap-hana-analyst-2.0.1-mac-intel.mcpb` |
+| Linux x86-64 | `sap-hana-analyst-2.0.1-linux.mcpb` |
 
-Each version has its own folder, such as `dist/2.0.0/`, with a `SHA256SUMS.txt` for every bundle in that folder. Running the command again verifies and reuses existing bundles and builds any missing targets. The builder reads its version from `version=` in [`sap-hana-analyst/hana_mcp_server.py`](sap-hana-analyst/hana_mcp_server.py).
+Each version has its own folder, such as `dist/2.0.1/`, with a `SHA256SUMS.txt` for every bundle in that folder. Running the command again verifies and reuses existing bundles and builds any missing targets. The builder reads its version from `version=` in [`sap-hana-analyst/hana_mcp_server.py`](sap-hana-analyst/hana_mcp_server.py).
 
 ## Track and share releases
 
@@ -86,6 +86,12 @@ uv run --no-project --with-requirements requirements.txt python -m unittest disc
 - **Report a vulnerability privately** — see [SECURITY.md](SECURITY.md). Never post credentials or hostnames in public issues.
 - **Bugs & feature requests:** open an [issue](https://github.com/dineshaiacademy/sap-hana-analyst-claude-extension/issues).
 - **Enterprise rollout, training & custom versions:** [support@dineshaiacademy.com](mailto:support@dineshaiacademy.com) · [dineshaiacademy.com](https://dineshaiacademy.com)
+
+## Support this project
+
+If SAP HANA Analyst saved you time, you can buy us a coffee. Your support helps us fix bugs, test new releases, and keep the extension free and open source. Thanks for using it.
+
+[![Buy us a coffee with PayPal](https://img.shields.io/badge/Buy%20us%20a%20coffee-10233F?style=for-the-badge&logo=paypal&logoColor=F59E0B)](https://www.paypal.com/ncp/payment/BY5NCR57JDUTC)
 
 ## License
 
